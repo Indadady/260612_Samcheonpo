@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- [SNS 공유 미리보기 설정] -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="남해안 2박 3일 명품 미식 투어 (거제/여수/순천)">
+    <meta property="og:description" content="6/12(금) 태백 출발! 저도 대통령별장부터 여수 요트투어, 순천만정원까지. 한일관 정식 등 전 일정 특식 포함.">
+    <!-- 썸네일은 웹페이지 메인 이미지 사용 -->
+    <meta property="og:image" content="https://tong.visitkorea.or.kr/cms/resource/62/2364862_image2_1.jpg">
+    <meta property="og:site_name" content="투어메이커">
+
+    <title>투어메이커 - 남해안 2박 3일 명품 투어</title>
+
+    <!-- 구글 애널리틱스 (필요시 ID 수정) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+            -webkit-print-color-adjust: exact; /* 인쇄 시 배경색/이미지 출력 강제 */
+            print-color-adjust: exact;
+        }
+        .text-primary { color: #006494; }
+        .bg-primary { background-color: #006494; }
+        
+        .timeline-line {
+            position: absolute;
+            left: 20px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background-color: #e2e8f0;
+            z-index: 0;
+        }
+        
+        html { scroll-behavior: smooth; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        .hover-card { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .hover-card:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        
+        /* iframe 반응형 처리 */
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 비율 */
+            height: 0;
+            overflow: hidden;
+            background: #000;
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* [인쇄 전용 스타일] A4 출력 최적화 */
+        @media print {
+            @page {
+                size: A4;
+                margin: 10mm; /* 여백 최소화 */
+            }
+            body {
+                background-color: white;
+                font-size: 11pt; /* 글자 크기 조정 */
+            }
+            nav {
+                display: none !important; /* 상단 메뉴 숨김 */
+            }
+            .fixed {
+                position: static !important; /* 고정 위치 해제 */
+            }
+            .max-w-3xl, .max-w-md {
+                max-width: 100% !important; /* 너비 제한 해제 */
+                width: 100% !important;
+                box-shadow: none !important;
+                margin: 0 !important;
+                padding-top: 0 !important;
+            }
+            .print\:hidden {
+                display: none !important;
+            }
+            .print\:block {
+                display: block !important;
+            }
+            /* 페이지 넘김 방지 */
+            .break-inside-avoid {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            /* 인쇄 시 링크 밑줄 제거 */
+            a { text-decoration: none; color: black; }
+            
+            /* 타임라인 레이아웃 조정 */
+            .timeline-line {
+                left: 15px;
+            }
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation (인쇄 시 숨김) -->
+    <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-md z-50 border-b border-gray-100 shadow-sm print:hidden">
+        <div class="max-w-3xl mx-auto px-4 py-3 flex justify-between items-center">
+            <!-- 로고 영역 -->
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHfgIX70O5k6Anuo0UgALIdaG9jSga9auHu3uyz0uEirylGPAJnjN_qQbvEGMUvPqUQf_g9FMNUHRxlDcUBf4vZ3Mpy4TnA9WxbmzWYK11gt2zuy_Irl4wctNFjcjLyPo0GPXV792o_J7L9guRMuDfeC1gy7USwywjYbECZgzcsHybuGRRAXAnO1eNmP8/s320/logo.png" 
+                 alt="투어메이커 로고" class="h-8 w-auto">
+            <a href="tel:010-3841-1361" class="text-xs font-bold text-primary border border-primary px-3 py-1.5 rounded-full hover:bg-primary hover:text-white transition">
+                <i class="fas fa-phone-alt mr-1"></i>빠른 예약
+            </a>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="max-w-3xl mx-auto bg-white min-h-screen shadow-2xl pb-24 pt-16 print:pt-0 print:pb-0 print:shadow-none">
+
+        <!-- Hero Section -->
+        <header class="relative h-[300px] print:h-[200px] overflow-hidden break-inside-avoid">
+            <img src="https://tong.visitkorea.or.kr/cms/resource/62/2364862_image2_1.jpg" 
+                 alt="여수 밤바다" class="w-full h-full object-cover transform hover:scale-105 transition duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 w-full p-6 text-white">
+                <div class="flex items-center space-x-2 mb-2">
+                    <span class="bg-blue-600 text-[10px] font-bold px-2 py-0.5 rounded shadow-sm print:border print:border-white">기획특가</span>
+                    <span class="bg-white/20 backdrop-blur-sm text-[10px] font-bold px-2 py-0.5 rounded print:text-white">2박 3일</span>
+                </div>
+                <h1 class="text-3xl font-black leading-tight mb-2 drop-shadow-md print:text-black print:text-4xl print:shadow-none print:drop-shadow-none" style="text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">남해안 명품 미식<br>낭만 힐링 투어</h1>
+                <div class="flex items-center text-sm font-medium">
+                    <i class="far fa-calendar-check text-yellow-400 mr-2 print:text-black"></i> 2026. 06. 12(금) 출발
+                </div>
+            </div>
+        </header>
+
+        <!-- Summary Info -->
+        <section class="px-5 relative z-10 -mt-8 mb-4 print:mt-4 print:mb-4 break-inside-avoid">
+            <div class="bg-white rounded-xl shadow-lg p-5 grid grid-cols-3 gap-2 text-center border border-gray-100 print:shadow-none print:border-2 print:border-gray-300">
+                <div class="flex flex-col items-center">
+                    <div class="w-10 h-10 bg-blue-50 rounded-full flex items-center justify-center mb-2 text-blue-600 print:bg-gray-100">
+                        <i class="fas fa-bus"></i>
+                    </div>
+                    <span class="text-xs text-gray-400 print:text-black">출발</span>
+                    <span class="font-bold text-sm">태백 07:00</span>
+                </div>
+                <div class="flex flex-col items-center border-l border-r border-gray-100 print:border-gray-300">
+                    <div class="w-10 h-10 bg-indigo-50 rounded-full flex items-center justify-center mb-2 text-indigo-600 print:bg-gray-100">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <span class="text-xs text-gray-400 print:text-black">식사</span>
+                    <span class="font-bold text-sm">특식 포함</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-10 h-10 bg-green-50 rounded-full flex items-center justify-center mb-2 text-green-600 print:bg-gray-100">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <span class="text-xs text-gray-400 print:text-black">코스</span>
+                    <span class="font-bold text-[13px]">거제/여수/순천</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ★ Price Info Section (요금안내 반영) -->
+        <section class="px-5 mb-8 print:mb-4 break-inside-avoid">
+            <div class="bg-gradient-to-r from-blue-900 to-indigo-800 rounded-xl shadow-lg p-5 text-white border border-blue-800 print:bg-white print:border-2 print:border-black print:text-black print:shadow-none">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="font-bold text-sm text-blue-200 print:text-gray-600">특별 기획 여행 요금 (1인)</h3>
+                        <p class="text-4xl font-black mt-1">680,000<span class="text-lg font-medium ml-1">원</span></p>
+                    </div>
+                    <div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center print:hidden">
+                        <i class="fas fa-won-sign text-2xl"></i>
+                    </div>
+                </div>
+                <div class="mt-4 pt-3 border-t border-white/20 text-xs text-blue-100 print:text-gray-600 print:border-gray-300 font-medium leading-relaxed">
+                    <i class="fas fa-check-circle mr-1 text-yellow-400 print:text-black"></i> 전 일정 식사(여수 한일관 한정식 등 특식 포함)<br>
+                    <i class="fas fa-check-circle mr-1 text-yellow-400 print:text-black"></i> 전 일정 숙박비, 차량비, 요트투어 및 관광지 입장료 일체 포함
+                </div>
+            </div>
+        </section>
+
+        <!-- Day 1 Itinerary -->
+        <section class="px-5 mb-8 print:mb-4 break-inside-avoid">
+            <div class="flex items-center mb-6 sticky top-16 bg-white/95 backdrop-blur py-2 z-20 border-b border-gray-50 print:static print:bg-white print:border-b-2 print:border-black print:mb-2">
+                <div class="bg-blue-600 text-white font-bold rounded-lg px-3 py-1.5 text-sm mr-3 shadow-md print:bg-black print:text-white print:shadow-none">
+                    1일차
+                </div>
+                <h2 class="text-lg font-bold text-gray-800">거가대교와 거제도 투어</h2>
+            </div>
+
+            <div class="relative pl-4">
+                <div class="timeline-line print:border-l print:border-gray-300"></div>
+
+                <!-- Item: Departure -->
+                <div class="relative pl-10 pb-8 break-inside-avoid">
+                    <div class="absolute left-0 top-1 w-10 h-10 bg-blue-100 text-blue-600 rounded-full border-4 border-white shadow-sm flex items-center justify-center z-10 print:bg-white print:border-2 print:border-gray-400">
+                        <i class="fas fa-bus"></i>
+                    </div>
+                    <div>
+                        <span class="text-blue-600 font-bold text-sm block mb-1">07:00</span>
+                        <h3 class="font-bold text-lg text-gray-800">태백 출발</h3>
+                        <p class="text-sm text-gray-500">집결 후 남해안으로 이동 (거가대교 경유)</p>
+                    </div>
+                </div>
+
+                <!-- Item: Jeodo -->
+                <div class="relative pl-10 pb-8 break-inside-avoid">
+                    <div class="absolute left-0 top-1 w-10 h-10 bg-green-100 text-green-600 rounded-full border-4 border-white shadow-sm flex items-center justify-center z-10 print:bg-white print:border-2 print:border-gray-400">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-100 hover-card print:shadow-none print:border print:border-gray-300">
+                        <h3 class="font-bold text-gray-800 text-lg mb-1">저도 대통령 별장 관람</h3>
+                        <p class="text-sm text-gray-600 mt-1">
+                            '바다의 청와대'라 불리는 청해대(靑海臺).<br>비경을 품은 비밀의 섬 산책
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Item: Lunch -->
+                <div class="relative pl-10 pb-8 break-inside-avoid">
+                    <div class="absolute left-0 top-1 w-10 h-10 bg-orange-100 text-orange-500 rounded-full border-4 border-white shadow-sm flex items-center justify-center z-10 print:bg-white print:border-2 print:border-gray-400">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-100 print:shadow-none print:border print:border-gray-300">
+                        <h3 class="font-bold text-gray-800 mb-1">거제도 중식</h3>
+                        <div class="flex items-center gap-2 mt-2 bg-orange-50 p-2 rounded-lg print:bg-gray-100">
+                            <span class="px-2 py-0.5 bg-white text-orange-600 text-[10px] font-bold rounded border border-orange-100 shadow-sm print:border-gray-400 print:text-black">MENU</span>
+                            <span class="text-sm text-gray-700 font-bold">멸치쌈밥 정식</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Geoje Jungle Dome -->
+                <div class="relative pl-10 pb-8 break-inside-avoid">
+                    <div class="absolute left-0 top-1 w-10 h-10 bg-blue-600 text-white rounded-full border-4 border-white shadow-md flex items-center justify-center z-10 print:bg-black print:text-white">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <div class="rounded-xl overflow-hidden shadow-md bg-white border border-gray-100 group hover-card print:shadow-none print:border print:border-gray-300">
+                        <div class="relative h-48 overflow-hidden bg-gray-200">
+                            <!-- 정글돔 이미지 업데이트 -->
+                            <img src="https://tse1.mm.bing.net/th/id/OIP.TUo-h3UFch3AOLeoxa1lbgHaHa?w=474&h=474&c=7&p=0" 
+                                 alt="거제 식물원 정글돔" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-bold text-lg text-gray-800">거제 식물원 (정글돔)</h3>
+                            <p class="text-sm text-gray-600 mt-2">
+                                국내 최대 규모의 웅장한 유리 온실 정글.<br>이국적인 열대 식물과 포토존 가득!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Hotel -->
+                <div class="relative pl-10 break-inside-avoid">
+                    <div class="absolute left-0 top-1 w-10 h-10 bg-indigo-600 text-white rounded-full border-4 border-white shadow-md flex items-center justify-center z-10 print:bg-black print:text-white">
+                        <i class="fas fa-bed"></i>
+                    </div>
+                    <div class="bg-indigo-50 p-4 rounded-xl shadow-sm border border-indigo-100 print:bg-gray-100 print:border-gray-300 print:shadow-none">
+                        <h3 class="font-bold text-indigo-900 print:text-black"><i class="fas fa-hotel mr-2 text-indigo-500 print:text-black"></i>통영 또는 삼천포 숙박</h3>
+                        <p class="text-sm text-indigo-700 mt-1 print:text-gray-600">석식 자율식사 후 편안한 휴식</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Divider -->
+        <div class="h-3 bg-gray-100 mb-8 border-t border-b border-gray-200 print:h-0 print:border-t-2 print:border-black print:my-4"></div>
+
+        <!-- Day 2 Itinerary -->
+        <section class="px-5 mb-8 print:mb-4 break-inside-avoid">
+            <div class="flex items-center mb-6 sticky top-16 bg-white/95 backdrop-blur py-2 z-20 border-b border-gray-50 print:static print:bg-white print:border-b-2 print:border-black print:mb-2">
+                <div class="bg-blue-600 text-white font-bold rounded-lg px-3 py-1.5 text-sm mr-3 shadow-md print:bg-black print:text-white print:shadow-none">
+                    2일차
+                </div>
+                <h2 class="text-lg font-bold text-gray-800">낭만 여수 완전정복</h2>
+            </div>
+
+            <div class="relative pl-4">
+                <div class="timeline-line print:border-l print:border-gray-300"></div>
+
+                 <!-- Item: Breakfast & Move -->
+                 <div class="relative pl-10 pb-8 break-inside-avoid">
+                    <div class="absolute left-0 top-1 w-10 h-10 bg-orange-100 text-orange-500 rounded-full border-4 border-white shadow-sm flex items-center justify-center z-10 print:bg-white print:border-2 print:border-gray-400">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-100 print:shadow-none print:border print:border-gray-300">
+                        <h3 class="font-bold text-gray-800">조식(한식) 후 여수로 이동</h3>
+                    </div>
+                </div>
+
+                <!-- Item: Yacht Tour -->
+                <div class="relative pl-10 pb-8 break-inside-avoid">
+                    <div class="absolute left-0 top-1 w-10 h-10 bg-blue-600 text-white rounded-full border-4 border-white shadow-md flex items-center justify-center z-10 print:bg-black print:text-white">
+                        <i class="fas fa-ship"></i>
+                    </div>
+                    <div class="rounded-xl overflow-hidden shadow-md bg-white border border-gray-100 group hover-card print:shadow-none print:border print:border-gray-300">
+                        <div class="relative h-48 overflow-hidden">
+                            <img src="https://res.klook.com/images/fl_lossy.progressive%2Cq_65/c_crop%2Cx_0%2Cy_697%2Ch_697%2Cw_2126/activities/wj6q3es3hcythirphtpo/YeosuYachtSailingExperienceonaCatamaran.jpg" 
+                                 alt="여수 요트 투어" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            <div class="absolute bottom-3 right-3 bg-blue-600/80 text-white text-xs px-2 py-1 rounded-full backdrop-blur-sm print:hidden">
+                                <i class="fas fa-star mr-1"></i>PREMIUM
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-bold text-lg text-gray-800">여수 럭셔리 요트 투어</h3>
+                            <p class="text-sm text-gray-600 mt-2">
+                                낭만 가득한 여수 바다를 가르는 특별한 경험.<br>프라이빗한 요트에서 즐기는 진정한 힐링.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Lunch -->
+                <div class="relative pl-10 pb-8 break-inside-avoid">
+                    <div class="absolute left-0 top-1 w-10 h-10 bg-orange-100 text-orange-500 rounded-full border-4 border-white shadow-sm flex items-center justify-center z-10 print:bg-white print:border-2 print:border-gray-400">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-100 hover-card print:shadow-none print:border print:border-gray-300">
+                        <h3 class="font-bold text-gray-800 mb-1">여수 중식</h3>
+                        <div class="flex items-center gap-2 mt-2 bg-orange-50 p-2 rounded-lg print:bg-gray-100">
+                            <span class="px-2 py-0.5 bg-white text-orange-600 text-[10px] font-bold rounded border border-orange-100 shadow-sm print:border-gray-400 print:text-black">MENU</span>
+                            <span class="text-sm text-gray-700 font-bold">갈치조림 정식</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Odongdo -->
+                <div class="relative pl-10 pb-8 break-inside-avoid">
+                    <div class="absolute left-0 top-1 w-10 h-10 bg-green-100 text-green-600 rounded-full border-4 border-white shadow-sm flex items-center justify-center z-10 print:bg-white print:border-2 print:border-gray-400">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-100 hover-card print:shadow-none print:border print:border-gray-300">
+                        <h3 class="font-bold text-lg text-gray-800 mb-1">오동도 관람</h3>
+                        <p class="text-sm text-gray-600 mt-1">동백나무 숲길 산책 및 바다 절경 감상</p>
+                    </div>
+                </div>
+
+                <!-- Item: Dinner & Night Tour -->
+                <div class="relative pl-10 break-inside-avoid">
+                    <div class="absolute left-0 top-1 w-10 h-10 bg-purple-600 text-white rounded-full border-4 border-white shadow-md flex items-center justify-center z-10 print:bg-black print:text-white">
+                        <i class="fas fa-moon"></i>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl shadow-lg border border-gray-100 hover-card mb-3 print:shadow-none print:border print:border-gray-300">
+                        <h3 class="font-bold text-gray-800 mb-1 text-lg">여수 석식: 한일관 (특식)</h3>
+                        <div class="flex items-center gap-2 mt-2 bg-purple-50 p-2 rounded-lg print:bg-gray-100">
+                            <span class="px-2 py-0.5 bg-white text-purple-600 text-[10px] font-bold rounded border border-purple-100 shadow-sm print:text-black print:border-gray-400">PREMIUM</span>
+                            <span class="text-sm text-gray-700">최고급 남도 해산물 한정식</span>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-indigo-50 p-3 rounded-lg border border-indigo-100 flex items-center mb-3 print:bg-gray-100 print:border-gray-300">
+                        <i class="fas fa-hotel text-indigo-500 mr-2 print:text-black"></i>
+                        <span class="text-sm font-bold text-indigo-900 print:text-black">여수 호텔 체크인</span>
+                    </div>
+
+                    <div class="bg-gray-800 text-white p-4 rounded-xl print:bg-white print:border-2 print:border-black print:text-black">
+                        <h3 class="font-bold text-lg"><i class="fas fa-star text-yellow-400 mr-2 print:text-black"></i>여수 밤바다 야경투어</h3>
+                        <p class="text-sm text-gray-300 mt-1 print:text-gray-600">환상적인 여수의 야경 감상 후 숙소 복귀 및 휴식</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Divider -->
+        <div class="h-3 bg-gray-100 mb-8 border-t border-b border-gray-200 print:h-0 print:border-t-2 print:border-black print:my-4"></div>
+
+        <!-- Day 3 Itinerary -->
+        <section class="px-5 mb-8 print:mb-4 break-inside-avoid">
+            <div class="flex items-center mb-6 sticky top-16 bg-white/95 backdrop-blur py-2 z-20 border-b border-gray-50 print:static print:bg-white print:border-b-2 print:border-black print:mb-2">
+                <div class="bg-blue-600 text-white font-bold rounded-lg px-3 py-1.5 text-sm mr-3 shadow-md print:bg-black print:text-white print:shadow-none">
+                    3일차
+                </div>
+                <h2 class="text-lg font-bold text-gray-800">순천 국가정원 & 복귀</h2>
+            </div>
+
+            <div class="relative pl-4">
+                <div class="timeline-line print:border-l print:border-gray-300"></div>
+
+                 <!-- Item: Breakfast -->
+                 <div class="relative pl-10 pb-8 break-inside-avoid">
+                    <div class="absolute left-0 top-1 w-10 h-10 bg-orange-100 text-orange-500 rounded-full border-4 border-white shadow-sm flex items-center justify-center z-10 print:bg-white print:border-2 print:border-gray-400">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-100 print:shadow-none print:border print:border-gray-300">
+                        <h3 class="font-bold text-gray-800">기상 및 조식</h3>
+                        <p class="text-sm text-gray-500 mt-1">속을 풀어주는 시원한 해장국</p>
+                    </div>
+                </div>
+
+                <!-- Item: Suncheon Garden -->
+                <div class="relative pl-10 pb-8 break-inside-avoid">
+                    <div class="absolute left-0 top-1 w-10 h-10 bg-green-600 text-white rounded-full border-4 border-white shadow-md flex items-center justify-center z-10 print:bg-black print:text-white">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <div class="rounded-xl overflow-hidden shadow-md bg-white border border-gray-100 group hover-card print:shadow-none print:border print:border-gray-300">
+                        <!-- 영상으로 대체 (V8takQfBJgY) - 인쇄 시 숨김 -->
+                        <div class="video-container print:hidden">
+                            <iframe src="https://www.youtube.com/embed/V8takQfBJgY" 
+                                    title="순천만국가정원 홍보영상" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowfullscreen>
+                            </iframe>
+                        </div>
+                        <!-- 인쇄 시 보여질 고화질 썸네일 -->
+                        <img src="https://img.youtube.com/vi/V8takQfBJgY/maxresdefault.jpg" 
+                             alt="순천만국가정원 썸네일" 
+                             class="hidden print:block w-full h-auto object-cover border-b border-gray-200">
+                             
+                        <div class="p-4">
+                            <h3 class="font-bold text-lg text-gray-800">순천만 국가정원 박람회</h3>
+                            <p class="text-sm text-gray-600 mt-2">
+                                봄꽃이 만개하는 세계적인 생태 정원의 힐링 산책.<br>아름다운 자연 속에서 피톤치드를 만끽하세요.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Lunch -->
+                <div class="relative pl-10 pb-8 break-inside-avoid">
+                    <div class="absolute left-0 top-1 w-10 h-10 bg-orange-100 text-orange-500 rounded-full border-4 border-white shadow-sm flex items-center justify-center z-10 print:bg-white print:border-2 print:border-gray-400">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-100 hover-card print:shadow-none print:border print:border-gray-300">
+                        <h3 class="font-bold text-gray-800 mb-1">순천 중식</h3>
+                        <div class="flex items-center gap-2 mt-2 bg-orange-50 p-2 rounded-lg print:bg-gray-100">
+                            <span class="px-2 py-0.5 bg-white text-orange-600 text-[10px] font-bold rounded border border-orange-100 shadow-sm print:border-gray-400 print:text-black">MENU</span>
+                            <span class="text-sm text-gray-700 font-bold">순천 명물 꼬막 정식</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Move to Taebaek -->
+                <div class="relative pl-10 pb-8 break-inside-avoid">
+                    <div class="absolute left-0 top-1 w-10 h-10 bg-gray-200 text-gray-600 rounded-full border-4 border-white shadow-sm flex items-center justify-center z-10 print:bg-white print:border-2 print:border-gray-400">
+                        <i class="fas fa-bus"></i>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-100 print:shadow-none print:border print:border-gray-300">
+                        <h3 class="font-bold text-gray-800 text-lg">태백으로 이동</h3>
+                        <p class="text-sm text-gray-500 mt-1">안전하게 태백으로 복귀합니다.</p>
+                    </div>
+                </div>
+
+                <!-- Item: Dinner & Finish -->
+                <div class="relative pl-10 break-inside-avoid">
+                    <div class="absolute left-0 top-1 w-10 h-10 bg-gray-800 text-white rounded-full border-4 border-white shadow-md flex items-center justify-center z-10 print:bg-black print:text-white">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    
+                    <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-100 hover-card mb-3 print:shadow-none print:border print:border-gray-300">
+                        <h3 class="font-bold text-gray-800 mb-1">이동 중 석식 (안동)</h3>
+                        <div class="flex items-center gap-2 mt-2 bg-orange-50 p-2 rounded-lg print:bg-gray-100">
+                            <span class="px-2 py-0.5 bg-white text-orange-600 text-[10px] font-bold rounded border border-orange-100 shadow-sm print:border-gray-400 print:text-black">MENU</span>
+                            <span class="text-sm text-gray-700 font-bold">안동 간고등어 정식</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-800 text-white p-5 rounded-xl shadow-lg print:bg-white print:border-2 print:border-black print:text-black print:shadow-none">
+                        <h3 class="font-bold text-lg text-center">태백 도착 후 해산</h3>
+                        <p class="text-sm text-gray-300 mt-2 text-center print:text-gray-600">
+                            함께해주셔서 감사합니다.<br>건강하고 즐거운 추억이 되셨길 바랍니다.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Video Curation Section (Yeosu Promo) -->
+        <section class="mb-10 px-5 break-inside-avoid">
+             <div class="bg-white rounded-xl shadow-lg border border-gray-100 overflow-hidden print:shadow-none print:border print:border-gray-300">
+                <div class="p-4 border-b border-gray-100 flex items-center justify-between bg-gray-50 print:bg-gray-100">
+                    <h3 class="font-bold text-gray-800 flex items-center">
+                        <i class="fab fa-youtube text-red-500 mr-2 text-xl print:text-black"></i> 여수 관광 홍보영상
+                    </h3>
+                    <span class="text-[10px] bg-red-100 text-red-600 px-2 py-1 rounded font-bold print:bg-white print:border print:border-gray-300 print:text-black">HOT</span>
+                </div>
+                <!-- YouTube Embed (0z-sOws6FBE) - 인쇄 시 숨김 -->
+                <div class="video-container print:hidden">
+                    <iframe src="https://www.youtube.com/embed/0z-sOws6FBE" 
+                            title="여수 관광 홍보영상" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen>
+                    </iframe>
+                </div>
+                <!-- 인쇄 시 보여질 고화질 썸네일 -->
+                <img src="https://img.youtube.com/vi/0z-sOws6FBE/maxresdefault.jpg" 
+                     alt="여수 관광 홍보영상 썸네일" 
+                     class="hidden print:block w-full h-auto object-cover border-b border-gray-200">
+
+                <div class="p-3 bg-white">
+                    <p class="text-xs text-gray-500">
+                        <i class="fas fa-info-circle mr-1"></i> "WITH US, WITH YEOSU" - 여수의 낭만을 미리 감상하세요.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Footer -->
+        <footer class="bg-gray-900 text-white p-6 rounded-t-3xl relative print:bg-white print:text-black print:border-t-2 print:border-black break-inside-avoid">
+            <div class="flex justify-center mb-6">
+                 <!-- 투어메이커 메인 로고 -->
+                 <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHfgIX70O5k6Anuo0UgALIdaG9jSga9auHu3uyz0uEirylGPAJnjN_qQbvEGMUvPqUQf_g9FMNUHRxlDcUBf4vZ3Mpy4TnA9WxbmzWYK11gt2zuy_Irl4wctNFjcjLyPo0GPXV792o_J7L9guRMuDfeC1gy7USwywjYbECZgzcsHybuGRRAXAnO1eNmP8/s320/logo.png" 
+                      alt="투어메이커 로고" class="h-8 brightness-0 invert hover:opacity-100 transition print:filter-none print:opacity-100">
+            </div>
+            
+            <h3 class="text-lg font-bold mb-4 text-center">여행 문의 및 예약</h3>
+            
+            <!-- Contact Cards Grid -->
+            <div class="grid grid-cols-2 gap-3 mb-6 print:grid-cols-2">
+                <!-- Contact 1 -->
+                <div class="bg-gray-800 rounded-xl p-4 flex items-center border border-gray-700 hover:border-gray-500 transition print:bg-white print:border print:border-gray-300">
+                    <div class="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center text-lg font-bold shrink-0 print:bg-gray-200 print:text-black">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="ml-3 flex-grow">
+                        <p class="font-bold text-sm print:text-black">정두영 이사</p>
+                        <p class="text-blue-400 text-sm font-bold print:text-black">010-3841-1361</p>
+                    </div>
+                </div>
+                
+                <!-- Contact 2 -->
+                <div class="bg-gray-800 rounded-xl p-4 flex items-center border border-gray-700 hover:border-gray-500 transition print:bg-white print:border print:border-gray-300">
+                    <div class="w-10 h-10 bg-indigo-600 rounded-full flex items-center justify-center text-lg font-bold shrink-0 print:bg-gray-200 print:text-black">
+                        <i class="fas fa-globe-asia"></i>
+                    </div>
+                    <div class="ml-3 flex-grow">
+                        <p class="font-bold text-sm print:text-black">이재명 해외담당</p>
+                        <p class="text-indigo-400 text-sm font-bold print:text-black">010-9443-7881</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Homepage Link (박스 형태) -->
+            <a href="http://tourmaker.kr" target="_blank" class="block w-full bg-gray-700 hover:bg-gray-600 text-gray-200 text-center font-bold text-sm py-4 rounded-xl transition mb-6 shadow-md border border-gray-600 print:bg-white print:border-black print:text-black print:border-2">
+                <i class="fas fa-home mr-2"></i> 투어메이커 홈페이지 방문하기
+            </a>
+
+            <!-- 투어메이커 규격 Footer Text -->
+            <div class="text-center border-t border-gray-800 pt-5 pb-2 print:border-gray-300">
+                <p style="font-size: 12px; color: #a1a1aa; text-align: center; margin-bottom: 4px;" class="print:text-gray-600">
+                    [System Powered by TOURMAKER] 본 스마트 가이드북은 <strong style="color:white" class="print:text-black">투어메이커</strong>의 기획과 <a href="http://tourmaker.kr" target="_blank" style="text-decoration: underline; color: #d4d4d8; font-weight: bold;" class="print:text-black">투어메이커</a>의 트래블 테크 기술 제휴로 제작되었습니다.
+                </p>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+</html>
